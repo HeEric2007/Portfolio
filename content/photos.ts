@@ -74,8 +74,8 @@ export const photos: PhotoItem[] = [
     type: "image",
     src: "/photos/cat.jpg",
     alt: "A white and tabby cat lying upside down on a cracked stone pavement, stretching with all four paws in the air.",
-    width: 1600,
-    height: 1200,
+    width: 1200,
+    height: 1600,
   },
   {
     id: "flower-field",
@@ -99,7 +99,7 @@ export const photos: PhotoItem[] = [
     type: "image",
     src: "/photos/butterfly.jpg",
     alt: "An installation of iridescent glass butterfly ornaments suspended on wires against a dark background.",
-    width: 1600,
-    height: 1200,
+    width: 1200,
+    height: 1600,
   },
 ];
