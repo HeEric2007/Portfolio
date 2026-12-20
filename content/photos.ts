@@ -28,6 +28,32 @@ export type PhotoItem =
 // which drops name.mp4 + name.jpg into public/photos/ for you.
 export const photos: PhotoItem[] = [
   {
+    id: "garage",
+    type: "image",
+    src: "/photos/garage.jpg",
+    alt: "Two dark blue sedans, a BMW and an Infiniti, parked with their headlights on in an empty covered driveway at night, under rows of strip lights.",
+    width: 1200,
+    height: 1600,
+  },
+  {
+    id: "koi",
+    type: "video",
+    src: "/photos/koi.mp4",
+    poster: "/photos/koi.jpg",
+    alt: "Orange, white, and yellow koi crowding together at the surface of a dark, rippling pond.",
+    width: 1200,
+    height: 1600,
+  },
+  {
+    id: "stream",
+    type: "video",
+    src: "/photos/stream.mp4",
+    poster: "/photos/stream.jpg",
+    alt: "A shallow stream running over boulders and driftwood through a dense green forest.",
+    width: 1200,
+    height: 1600,
+  },
+  {
     id: "pokemon",
     type: "image",
     src: "/photos/pokemon.jpg",
