@@ -44,11 +44,13 @@ export function ExperienceCard({ experience }: { experience: Experience }) {
               {experience.end ? formatDate(experience.end) : "present"}
             </span>
           </div>
-          <ul className="mt-4 list-disc space-y-2 pl-5 text-muted">
-            {experience.bullets.map((bullet, i) => (
-              <li key={i}>{bullet}</li>
-            ))}
-          </ul>
+          {experience.bullets.length > 0 && (
+            <ul className="mt-4 list-disc space-y-2 pl-5 text-muted">
+              {experience.bullets.map((bullet, i) => (
+                <li key={i}>{bullet}</li>
+              ))}
+            </ul>
+          )}
         </div>
       </div>
     </div>
