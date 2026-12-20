@@ -17,7 +17,7 @@ export const projects: Project[] = [
     slug: "gopherfy",
     name: "gopherfy",
     description:
-      "Discord bot: email OTP proves @umn.edu ownership, remembers the user, and auto-assigns verified when they join any server running Gopherfy. Currently supporting 3,500 members.",
+      "Discord bot: email OTP proves @umn.edu ownership, remembers the user, and auto-assigns verified when they join any server running Gopherfy. Currently supporting 3,700+ members.",
     tags: [
       "JavaScript",
       "Node.js",

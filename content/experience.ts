@@ -16,6 +16,7 @@ export const experience: Experience[] = [
   {
     role: "incoming software engineering intern",
     org: "unitedhealth group (optum)",
+    logo: "/logos/optum.svg",
     start: "2027-06",
     end: "2027-08",
     bullets: [],
@@ -23,12 +24,13 @@ export const experience: Experience[] = [
   {
     role: "incoming software engineering intern",
     org: "entravia",
+    logo: "/logos/entravia.png",
     start: "2027-01",
     end: "2027-05",
     bullets: [],
   },
   {
-    role: "software development intern",
+    role: "software engineering intern",
     org: "billion dollar startup ideas",
     logo: "/logos/bdsi.png",
     start: "2024-06",
