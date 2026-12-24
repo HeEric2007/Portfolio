@@ -7,6 +7,8 @@ export type Project = {
   tags: string[];
   /** If set, the whole card links here (opens in a new tab). Omit for unlaunched/private work. */
   url?: string;
+  /** Optional live app. Adds a "try it yourself here" link after the description. */
+  demo?: string;
   year: number;
 };
 
@@ -65,6 +67,7 @@ export const projects: Project[] = [
       "GitHub Actions",
     ],
     url: "https://github.com/HeEric2007/shelfie",
+    demo: "https://heeric2007.github.io/shelfie/",
     year: 2026,
   },
   {
