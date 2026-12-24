@@ -50,6 +50,24 @@ export const projects: Project[] = [
     year: 2026,
   },
   {
+    slug: "shelfie",
+    name: "shelfie",
+    description:
+      "Installable web app for tracking Smiski and Sonny Angel collections. It identifies figures from a photo with an on-device model, tracks eBay prices, and lets friends compare shelves and trade. Currently supporting 10+ users.",
+    tags: [
+      "JavaScript",
+      "PWA",
+      "Firebase",
+      "Firestore",
+      "ONNX Runtime",
+      "DINOv2",
+      "eBay API",
+      "GitHub Actions",
+    ],
+    url: "https://github.com/HeEric2007/shelfie",
+    year: 2026,
+  },
+  {
     slug: "merit",
     name: "merit",
     description:
